@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-cream: #FAF7F2;
+  --color-terracotta: #7B3F2B;
+  --color-terracotta-dark: #5C4033;
+  --color-sage: #8A9E7C;
+  --color-bark: #3D2B1F;
+
+  --font-playfair: var(--font-playfair-display), serif;
+  --font-inter: var(--font-inter-var), sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-inter-var), sans-serif;
+  background-color: #FAF7F2;
+  color: #3D2B1F;
+}
+
+/* Font utility classes */
+.font-playfair {
+  font-family: var(--font-playfair-display), serif;
+}
+
+.font-inter {
+  font-family: var(--font-inter-var), sans-serif;
+}
