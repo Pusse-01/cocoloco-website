@@ -81,7 +81,7 @@ function MenuCard({ borderColor, icon, title, description, items }: MenuCardProp
       <h3
         className="text-xl font-bold mb-2"
         style={{
-          fontFamily: "var(--font-playfair-display), serif",
+          fontFamily: "'Playfair Display', Georgia, serif",
           color: "#3D2B1F",
         }}
       >
@@ -164,7 +164,7 @@ export default function MenuSection() {
           </p>
           <h2
             className="text-[#7B3F2B] text-3xl md:text-4xl font-bold"
-            style={{ fontFamily: "var(--font-playfair-display), serif" }}
+            style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
           >
             Something for Everyone
           </h2>

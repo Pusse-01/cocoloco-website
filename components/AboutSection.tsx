@@ -16,7 +16,7 @@ export default function AboutSection() {
             </p>
             <h2
               className="text-[#7B3F2B] text-3xl md:text-4xl font-bold leading-snug mb-6"
-              style={{ fontFamily: "var(--font-playfair-display), serif" }}
+              style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
             >
               Born in Sri Lanka,
               <br />

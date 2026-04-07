@@ -32,7 +32,7 @@ export default function HeroSection() {
         {/* H1 */}
         <h1
           className="text-[#FAF7F2] font-bold text-5xl md:text-7xl leading-tight mb-6"
-          style={{ fontFamily: "var(--font-playfair-display), serif" }}
+          style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
         >
           Geelong&apos;s 1st
           <br />

@@ -31,7 +31,7 @@ export default function SocialSection() {
         <div className="text-center mb-10">
           <h2
             className="text-[#7B3F2B] text-3xl md:text-4xl font-bold mb-4"
-            style={{ fontFamily: "var(--font-playfair-display), serif" }}
+            style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
           >
             Follow Our Journey
           </h2>

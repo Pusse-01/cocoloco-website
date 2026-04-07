@@ -91,7 +91,7 @@ export default function VisitSection() {
             <div className="mb-6">
               <span
                 className="text-[#FAF7F2] font-bold text-2xl"
-                style={{ fontFamily: "var(--font-playfair-display), serif" }}
+                style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
               >
                 COCO LOCO
               </span>
@@ -148,7 +148,7 @@ export default function VisitSection() {
           <div>
             <h3
               className="text-[#FAF7F2] text-2xl font-bold mb-2"
-              style={{ fontFamily: "var(--font-playfair-display), serif" }}
+              style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
             >
               Stay in the Loop
             </h3>

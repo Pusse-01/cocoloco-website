@@ -34,7 +34,7 @@ export default function Navbar() {
           <a href="#" className="flex flex-col items-start">
             <span
               className="text-[#7B3F2B] font-bold text-xl leading-tight"
-              style={{ fontFamily: "var(--font-playfair-display), serif" }}
+              style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
             >
               COCO LOCO
             </span>
